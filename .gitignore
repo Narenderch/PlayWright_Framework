@@ -1,0 +1,14 @@
+node_modules/
+test-results/
+reports/
+playwright-report/
+.env
+*.log
+.DS_Store
+data/*.xlsx
+
+.metadata/
+node_modules/
+test-results/
+playwright-report/
+.env

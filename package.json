@@ -1,0 +1,29 @@
+{
+  "name": "playwright-automation-framework",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:login": "npx playwright test tests/login.spec.js",
+    "test:user-management": "npx playwright test tests/userManagement.spec.js",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report reports/html-report",
+    "clean": "rimraf reports test-results"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Playwright Automation Framework for ResponsiveEd Engage Application",
+  "dependencies": {
+    "@playwright/test": "^1.57.0",
+    "dotenv": "^17.2.3",
+    "exceljs": "^4.4.0",
+    "playwright": "^1.57.0"
+  }
+}
